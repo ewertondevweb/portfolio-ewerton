@@ -1,7 +1,6 @@
 import React from "react";
 
-// 👇 Cole aqui os links reais dos seus projetos em produção
-const URL_MERCADO_BATATA = "https://SEU-SITE-MERCADO-DO-BATATA.com.br";
+const URL_MERCADO_BATATA = "https://mercadinhodobatata.com.br/";
 const URL_BLOG_RECEITAS = "https://SEU-SITE-BLOG-RECEITAS.com.br";
 const URL_GITHUB = "https://github.com/ewertondevweb";
 
